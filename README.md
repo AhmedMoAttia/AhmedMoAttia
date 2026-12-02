@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ahmed Attia</h1>
-<h3 align="center">Software & ML engineer</h3>
-
-- 🔭 I’m currently working on **Forecasting directional movements of stock prices for intraday trading, Generative Adversarial Networks Approach for Realistic Market Simulation**
-
-- 🌱 I’m currently reading **Dive into Deep Learning, Natural Language Processing with Transformers, Building Data Science Applications with FastAPI**
+<h3 align="center">Software & ML Engineer</h3>
 
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/sc-AhmedAttia)
 
